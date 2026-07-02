@@ -1,0 +1,6 @@
+{
+  "name": "Velocity Customs",
+  "description": "Showroom e atelier de customização exclusiva de motocicletas clássicas e modernas de alta cilindrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
